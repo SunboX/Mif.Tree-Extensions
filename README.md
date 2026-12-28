@@ -1,6 +1,8 @@
 Mif.Tree Extensions
 ===
 
+[![AI-assisted PRs welcome](https://img.shields.io/badge/AI--assisted_PRs-welcome-brightgreen)](AI_POLICY.md)
+
 My little collection of useful extensions for the famous [MooTools Tree control](http://github.com/creaven/miftree). I thought this could be useful for someone else so i share them here.
 
 
